@@ -1,23 +1,25 @@
 import { Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import { Component, type ReactNode } from 'react';
 import { Layout } from './ui/Layout';
+import { Dashboard, Analytics, Dna, Review, CalendarPage } from './pages/v2a';
+import { DecodeVideo, WriteNew, ScriptNew, DesignNew, VideoNew } from './pages/v2b';
 import { Login, Onboarding, Search, Settings, Integrations, Audit, Inbox, Help } from './pages/sys';
-import { Dashboard, RunNew, RunList, RunDetail } from './pages/m01';
-import { Dna, Products, EvidencePage, DnaVersions } from './pages/m02';
+import { RunNew, RunList, RunDetail } from './pages/m01';
+import { Products, EvidencePage, DnaVersions } from './pages/m02';
 import { Research, ResearchImport, ResearchReport } from './pages/m03';
-import { DecodeList, DecodeNew, DecodeVideo, DecodeText, FormulaLab } from './pages/m04';
+import { DecodeList, DecodeNew, DecodeText, FormulaLab } from './pages/m04';
 import { Personas, Insights, InsightDetail } from './pages/m05';
-import { Strategy, Matrix, CalendarPage, BriefDetail } from './pages/m06';
+import { Strategy, Matrix, BriefDetail } from './pages/m06';
 import { Ideas, Hooks, IdeaReview } from './pages/m07';
-import { WriteNew, WriteBatch, WriteEdit, WritePreview } from './pages/m08';
-import { ScriptNew, Storyboard, Prompts, Variants } from './pages/m09';
-import { DesignNew, Carousel, DesignVariants, Templates } from './pages/m10';
-import { VideoNew, VideoAudio, VideoEdit, VideoJobs } from './pages/m11';
+import { WriteBatch, WriteEdit, WritePreview } from './pages/m08';
+import { Storyboard, Prompts, Variants } from './pages/m09';
+import { Carousel, DesignVariants, Templates } from './pages/m10';
+import { VideoAudio, VideoEdit, VideoJobs } from './pages/m11';
 import { RepurposeNew, Clips, RepurposeResult } from './pages/m12';
-import { QualityQueue, Review, Score, Approval } from './pages/m13';
+import { QualityQueue, Score, Approval } from './pages/m13';
 import { Library, Media, Winners, ExportPage } from './pages/m14';
 import { PublishCalendar, PublishNew, Affiliate, PublishHistory } from './pages/m15';
-import { Analytics, AnalyticsImport, Experiments, Skills, Actions } from './pages/m16';
+import { AnalyticsImport, Experiments, Skills, Actions } from './pages/m16';
 
 class Boundary extends Component<{ children: ReactNode; k: string }, { err: Error | null }> {
   state = { err: null as Error | null };

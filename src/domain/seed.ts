@@ -4,7 +4,7 @@ import { hash } from './util';
 import { generateContent } from './ai';
 import { runQa, RULE_ENGINE_VERSION } from './qa';
 
-export const SCHEMA_VERSION = 3;
+export const SCHEMA_VERSION = 4;
 const D = (daysAgo: number, h = 9) => { const d = new Date(); d.setDate(d.getDate() - daysAgo); d.setHours(h, 0, 0, 0); return d.toISOString(); };
 const F = (daysAhead: number, h = 9) => D(-daysAhead, h);
 const WEB = 'https://teenie.com.vn/san-pham/';
@@ -171,12 +171,16 @@ export function createSeed(): DB {
     mkBrief('br_2', 'BR-002', 'cp_f2', 'BVS-245', 'B', 'F2', 'pl_P05', 'TIKTOK_SCRIPT', 'Teen biết chuẩn bị túi dự phòng cho ngày học dài', 'Chọn theo tình huống trong ngày', 'Xem bảng chọn size cùng mẹ', 3, 'APPROVED', ['in_2']),
     mkBrief('br_3', 'BR-003', 'cp_f1', 'QUAN-SM', 'A', 'F1', 'pl_P04', 'SEO_ARTICLE', 'Bài SEO hướng dẫn chọn size quần cho con', 'Chọn size theo vòng hông', 'Xem bảng chọn size', 1, 'DRAFT', ['in_4']),
   );
-  const cal = (id: string, title: string, d: number, channel: string, state: 'PRODUCTION' | 'REVIEW' | 'APPROVED', f: FLine, persona: PersonaCode, briefId: string | null) => ({ id, briefId, title, date: F(d).slice(0, 10), channel, state, f, persona, locked: state === 'APPROVED' });
+  // Lịch: rải trong tuần hiện tại (T2 → CN) kèm giờ giờ VN, như bản mẫu
+  const wk = (dow: number, hm: string) => { const d = new Date(); d.setHours(0, 0, 0, 0); d.setDate(d.getDate() - ((d.getDay() + 6) % 7) + dow); const p = (n: number) => String(n).padStart(2, '0'); return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}T${hm}`; };
+  const cal = (id: string, title: string, dow: number, hm: string, channel: string, state: 'PRODUCTION' | 'REVIEW' | 'APPROVED', f: FLine, persona: PersonaCode, briefId: string | null) => ({ id, briefId, title, date: wk(dow, hm), channel, state, f, persona, locked: state === 'APPROVED' });
   db.calendar.push(
-    cal('cl_1', 'Mẹ cùng con mở Kit', 0, 'Facebook', 'APPROVED', 'F1', 'A', 'br_1'), cal('cl_2', 'Túi dự phòng đi học', 1, 'TikTok', 'REVIEW', 'F2', 'B', 'br_2'),
-    cal('cl_3', 'Checklist trước kỳ đầu', 2, 'Facebook', 'PRODUCTION', 'F1', 'A', 'br_1'), cal('cl_4', 'Chọn size quần cho con', 3, 'Website', 'PRODUCTION', 'F1', 'A', 'br_3'),
-    cal('cl_5', 'Bạn giúp bạn', 4, 'TikTok', 'PRODUCTION', 'F3', 'B', null), cal('cl_6', 'Góc hỗ trợ của lớp', 5, 'Email', 'PRODUCTION', 'F3', 'C', null),
+    cal('cl_1', 'Mẹ cùng con mở Kit', 0, '09:00', 'Facebook', 'APPROVED', 'F1', 'A', 'br_1'), cal('cl_2', 'Túi dự phòng đi học', 1, '10:30', 'TikTok', 'REVIEW', 'F2', 'B', 'br_2'),
+    cal('cl_3', 'Checklist trước kỳ đầu', 2, '14:00', 'Facebook', 'PRODUCTION', 'F1', 'A', 'br_1'), cal('cl_4', 'Chọn size quần cho con', 3, '09:00', 'Website', 'PRODUCTION', 'F1', 'A', 'br_3'),
+    cal('cl_5', 'Bạn giúp bạn', 4, '16:00', 'TikTok', 'REVIEW', 'F3', 'B', null), cal('cl_6', 'Góc hỗ trợ của lớp', 5, '10:00', 'Email', 'PRODUCTION', 'F3', 'C', null),
+    cal('cl_8', 'Mẹo chuẩn bị đồ cho tiết thể dục', 6, '19:00', 'Instagram', 'APPROVED', 'F2', 'B', null),
     { id: 'cl_7', briefId: null, title: 'Một ngày học dài – chọn gì?', date: null, channel: 'TikTok', state: 'PRODUCTION', f: 'F2', persona: 'B', locked: false },
+    { id: 'cl_9', briefId: null, title: 'Mẹ hỏi – con đáp: lần đầu', date: null, channel: 'Facebook', state: 'PRODUCTION', f: 'F1', persona: 'A', locked: false },
   );
   const now = new Date().toISOString();
   db.ideas.push(
