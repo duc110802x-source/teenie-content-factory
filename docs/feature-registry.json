@@ -1,0 +1,970 @@
+{
+    "generatedFrom":  "01_TEENIE_Content_Factory_Dac_Ta_Phan_Mem_Vibe_Coding_V1.0",
+    "statusLegend":  {
+                         "IMPLEMENTED_DEMO":  "Chạy được trong bản DEMO (dữ liệu trình duyệt, mock AI)",
+                         "MANUAL_READY":  "Luồng thủ công đầy đủ; tự động cần kết nối kênh",
+                         "BLOCKED_EXTERNAL":  "Có UI/luồng, phần xử lý thật cần provider ngoài (CONFIG_REQUIRED)"
+                     },
+    "features":  [
+                     {
+                         "id":  "FR-001",
+                         "module":  "M01",
+                         "title":  "Dashboard tổng quan",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-002",
+                         "module":  "M01",
+                         "title":  "AI Content Director",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-003",
+                         "module":  "M01",
+                         "title":  "Daily Briefing",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-004",
+                         "module":  "M01",
+                         "title":  "Smart Task",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-005",
+                         "module":  "M01",
+                         "title":  "Production Pipeline",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-006",
+                         "module":  "M01",
+                         "title":  "Content KPI",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-007",
+                         "module":  "M01",
+                         "title":  "Cost Tracker",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-008",
+                         "module":  "M01",
+                         "title":  "Notification Center",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-009",
+                         "module":  "M01",
+                         "title":  "AI Chat Workspace",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-010",
+                         "module":  "M01",
+                         "title":  "One-click Factory",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-011",
+                         "module":  "M02",
+                         "title":  "Business DNA",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-012",
+                         "module":  "M02",
+                         "title":  "Brand DNA",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-013",
+                         "module":  "M02",
+                         "title":  "Product DNA",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-014",
+                         "module":  "M02",
+                         "title":  "Customer DNA",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-015",
+                         "module":  "M02",
+                         "title":  "Brand Voice",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-016",
+                         "module":  "M02",
+                         "title":  "Visual DNA",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-017",
+                         "module":  "M02",
+                         "title":  "Evidence Library",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-018",
+                         "module":  "M02",
+                         "title":  "Claim Library",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-019",
+                         "module":  "M02",
+                         "title":  "DNA Version Control",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-020",
+                         "module":  "M02",
+                         "title":  "DNA Auto Injection",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-021",
+                         "module":  "M03",
+                         "title":  "Trend Radar",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-022",
+                         "module":  "M03",
+                         "title":  "Keyword Research",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-023",
+                         "module":  "M03",
+                         "title":  "Competitor Tracker",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-024",
+                         "module":  "M03",
+                         "title":  "Viral Content Finder",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-025",
+                         "module":  "M03",
+                         "title":  "Winning Video Finder",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-026",
+                         "module":  "M03",
+                         "title":  "Comment Mining",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-027",
+                         "module":  "M03",
+                         "title":  "Review Mining",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-028",
+                         "module":  "M03",
+                         "title":  "Customer Question Finder",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-029",
+                         "module":  "M03",
+                         "title":  "Content Gap Analysis",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-030",
+                         "module":  "M03",
+                         "title":  "Market Intelligence Report",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-031",
+                         "module":  "M04",
+                         "title":  "Viral Post Decoder",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-032",
+                         "module":  "M04",
+                         "title":  "Sales Post Decoder",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-033",
+                         "module":  "M04",
+                         "title":  "TikTok Video Decoder",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-034",
+                         "module":  "M04",
+                         "title":  "Affiliate Video Decoder",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-035",
+                         "module":  "M04",
+                         "title":  "Ads Decoder",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-036",
+                         "module":  "M04",
+                         "title":  "Campaign Decoder",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-037",
+                         "module":  "M04",
+                         "title":  "Hook Decoder",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-038",
+                         "module":  "M04",
+                         "title":  "Psychology Decoder",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-039",
+                         "module":  "M04",
+                         "title":  "Formula Extractor",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-040",
+                         "module":  "M04",
+                         "title":  "Decode to AI Skill",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-041",
+                         "module":  "M05",
+                         "title":  "Customer Persona",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-042",
+                         "module":  "M05",
+                         "title":  "Pain Point Library",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-043",
+                         "module":  "M05",
+                         "title":  "Desire Library",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-044",
+                         "module":  "M05",
+                         "title":  "Objection Library",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-045",
+                         "module":  "M05",
+                         "title":  "Buying Trigger",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-046",
+                         "module":  "M05",
+                         "title":  "Customer Journey",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-047",
+                         "module":  "M05",
+                         "title":  "Voice of Customer",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-048",
+                         "module":  "M05",
+                         "title":  "Insight Clustering",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-049",
+                         "module":  "M05",
+                         "title":  "Insight to Content",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-050",
+                         "module":  "M05",
+                         "title":  "Insight Validation",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-051",
+                         "module":  "M06",
+                         "title":  "Content Strategy Builder",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-052",
+                         "module":  "M06",
+                         "title":  "Content Pillar Builder",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-053",
+                         "module":  "M06",
+                         "title":  "Content Funnel",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-054",
+                         "module":  "M06",
+                         "title":  "Content Matrix",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-055",
+                         "module":  "M06",
+                         "title":  "Campaign Planner",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-056",
+                         "module":  "M06",
+                         "title":  "Seasonal Planner",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-057",
+                         "module":  "M06",
+                         "title":  "Content Calendar",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-058",
+                         "module":  "M06",
+                         "title":  "Content Mix Optimizer",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-059",
+                         "module":  "M06",
+                         "title":  "Channel Strategy",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-060",
+                         "module":  "M06",
+                         "title":  "Auto Content Planning",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-061",
+                         "module":  "M07",
+                         "title":  "Idea Generator",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-062",
+                         "module":  "M07",
+                         "title":  "Hook Generator",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-063",
+                         "module":  "M07",
+                         "title":  "Headline Generator",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-064",
+                         "module":  "M07",
+                         "title":  "Content Angle Generator",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-065",
+                         "module":  "M07",
+                         "title":  "Big Idea Generator",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-066",
+                         "module":  "M07",
+                         "title":  "Trend Adaptation",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-067",
+                         "module":  "M07",
+                         "title":  "Story Idea Generator",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-068",
+                         "module":  "M07",
+                         "title":  "CTA Generator",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-069",
+                         "module":  "M07",
+                         "title":  "Idea Scoring",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-070",
+                         "module":  "M07",
+                         "title":  "Duplicate Detector",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-071",
+                         "module":  "M08",
+                         "title":  "Facebook Writer",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-072",
+                         "module":  "M08",
+                         "title":  "Viral Business Writer",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-073",
+                         "module":  "M08",
+                         "title":  "Sales Copywriter",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-074",
+                         "module":  "M08",
+                         "title":  "Storytelling Writer",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-075",
+                         "module":  "M08",
+                         "title":  "Educational Writer",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-076",
+                         "module":  "M08",
+                         "title":  "SEO Article Writer",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-077",
+                         "module":  "M08",
+                         "title":  "Product Description",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-078",
+                         "module":  "M08",
+                         "title":  "Ads Copywriter",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-079",
+                         "module":  "M08",
+                         "title":  "Email \u0026 Zalo Writer",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-080",
+                         "module":  "M08",
+                         "title":  "Bulk Writing",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-081",
+                         "module":  "M09",
+                         "title":  "TikTok Script",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-082",
+                         "module":  "M09",
+                         "title":  "Affiliate Script",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-083",
+                         "module":  "M09",
+                         "title":  "UGC Script",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-084",
+                         "module":  "M09",
+                         "title":  "Video Ads Script",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-085",
+                         "module":  "M09",
+                         "title":  "Product Demo Script",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-086",
+                         "module":  "M09",
+                         "title":  "Educational Video",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-087",
+                         "module":  "M09",
+                         "title":  "Storyboard Generator",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-088",
+                         "module":  "M09",
+                         "title":  "Shot List Generator",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-089",
+                         "module":  "M09",
+                         "title":  "AI Video Prompt",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-090",
+                         "module":  "M09",
+                         "title":  "Script Variations",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-091",
+                         "module":  "M10",
+                         "title":  "Image Brief Builder",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-092",
+                         "module":  "M10",
+                         "title":  "AI Image Generator",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-093",
+                         "module":  "M10",
+                         "title":  "Product Visual Studio",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-094",
+                         "module":  "M10",
+                         "title":  "Social Banner",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-095",
+                         "module":  "M10",
+                         "title":  "Carousel Designer",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-096",
+                         "module":  "M10",
+                         "title":  "Infographic Builder",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-097",
+                         "module":  "M10",
+                         "title":  "Thumbnail Generator",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-098",
+                         "module":  "M10",
+                         "title":  "Background Generator",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-099",
+                         "module":  "M10",
+                         "title":  "Brand Template",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-100",
+                         "module":  "M10",
+                         "title":  "Multi-size Export",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-101",
+                         "module":  "M11",
+                         "title":  "Text to Video",
+                         "status":  "BLOCKED_EXTERNAL"
+                     },
+                     {
+                         "id":  "FR-102",
+                         "module":  "M11",
+                         "title":  "Image to Video",
+                         "status":  "BLOCKED_EXTERNAL"
+                     },
+                     {
+                         "id":  "FR-103",
+                         "module":  "M11",
+                         "title":  "Character Library",
+                         "status":  "BLOCKED_EXTERNAL"
+                     },
+                     {
+                         "id":  "FR-104",
+                         "module":  "M11",
+                         "title":  "Scene Generator",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-105",
+                         "module":  "M11",
+                         "title":  "Voice-over Generator",
+                         "status":  "BLOCKED_EXTERNAL"
+                     },
+                     {
+                         "id":  "FR-106",
+                         "module":  "M11",
+                         "title":  "Auto Subtitle",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-107",
+                         "module":  "M11",
+                         "title":  "Video Assembly",
+                         "status":  "BLOCKED_EXTERNAL"
+                     },
+                     {
+                         "id":  "FR-108",
+                         "module":  "M11",
+                         "title":  "Video Resizer",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-109",
+                         "module":  "M11",
+                         "title":  "Video Quality Check",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-110",
+                         "module":  "M11",
+                         "title":  "Bulk Video Production",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-111",
+                         "module":  "M12",
+                         "title":  "Video to Article",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-112",
+                         "module":  "M12",
+                         "title":  "Article to Video",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-113",
+                         "module":  "M12",
+                         "title":  "Long to Short Video",
+                         "status":  "BLOCKED_EXTERNAL"
+                     },
+                     {
+                         "id":  "FR-114",
+                         "module":  "M12",
+                         "title":  "Article to Carousel",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-115",
+                         "module":  "M12",
+                         "title":  "Review to Content",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-116",
+                         "module":  "M12",
+                         "title":  "Live to Short Clips",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-117",
+                         "module":  "M12",
+                         "title":  "Cross-platform Rewrite",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-118",
+                         "module":  "M12",
+                         "title":  "Content Refresh",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-119",
+                         "module":  "M12",
+                         "title":  "Winning Content Expansion",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-120",
+                         "module":  "M12",
+                         "title":  "One to Many Factory",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-121",
+                         "module":  "M13",
+                         "title":  "DNA Compliance",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-122",
+                         "module":  "M13",
+                         "title":  "Product Fact Check",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-123",
+                         "module":  "M13",
+                         "title":  "Claim Checker",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-124",
+                         "module":  "M13",
+                         "title":  "Platform Policy Check",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-125",
+                         "module":  "M13",
+                         "title":  "Brand Voice Check",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-126",
+                         "module":  "M13",
+                         "title":  "Copyright Check",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-127",
+                         "module":  "M13",
+                         "title":  "Conversion Score",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-128",
+                         "module":  "M13",
+                         "title":  "Viral Potential Score",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-129",
+                         "module":  "M13",
+                         "title":  "Auto Revision",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-130",
+                         "module":  "M13",
+                         "title":  "Human Approval",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-131",
+                         "module":  "M14",
+                         "title":  "Central Content Library",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-132",
+                         "module":  "M14",
+                         "title":  "Smart Tagging",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-133",
+                         "module":  "M14",
+                         "title":  "Semantic Search",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-134",
+                         "module":  "M14",
+                         "title":  "Media Asset Library",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-135",
+                         "module":  "M14",
+                         "title":  "Hook Library",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-136",
+                         "module":  "M14",
+                         "title":  "Script Library",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-137",
+                         "module":  "M14",
+                         "title":  "Winning Content Library",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-138",
+                         "module":  "M14",
+                         "title":  "Version History",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-139",
+                         "module":  "M14",
+                         "title":  "Usage Tracking",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-140",
+                         "module":  "M14",
+                         "title":  "Bulk Export",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-141",
+                         "module":  "M15",
+                         "title":  "Channel Manager",
+                         "status":  "BLOCKED_EXTERNAL"
+                     },
+                     {
+                         "id":  "FR-142",
+                         "module":  "M15",
+                         "title":  "Publishing Calendar",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-143",
+                         "module":  "M15",
+                         "title":  "Facebook Publishing",
+                         "status":  "MANUAL_READY"
+                     },
+                     {
+                         "id":  "FR-144",
+                         "module":  "M15",
+                         "title":  "TikTok Export",
+                         "status":  "MANUAL_READY"
+                     },
+                     {
+                         "id":  "FR-145",
+                         "module":  "M15",
+                         "title":  "Instagram Publishing",
+                         "status":  "MANUAL_READY"
+                     },
+                     {
+                         "id":  "FR-146",
+                         "module":  "M15",
+                         "title":  "YouTube Distribution",
+                         "status":  "MANUAL_READY"
+                     },
+                     {
+                         "id":  "FR-147",
+                         "module":  "M15",
+                         "title":  "Website Publishing",
+                         "status":  "MANUAL_READY"
+                     },
+                     {
+                         "id":  "FR-148",
+                         "module":  "M15",
+                         "title":  "Affiliate Content Pack",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-149",
+                         "module":  "M15",
+                         "title":  "Smart Publishing Time",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-150",
+                         "module":  "M15",
+                         "title":  "Publishing Status",
+                         "status":  "MANUAL_READY"
+                     },
+                     {
+                         "id":  "FR-151",
+                         "module":  "M16",
+                         "title":  "Content Analytics",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-152",
+                         "module":  "M16",
+                         "title":  "Engagement Analytics",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-153",
+                         "module":  "M16",
+                         "title":  "Retention Analytics",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-154",
+                         "module":  "M16",
+                         "title":  "Conversion Tracking",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-155",
+                         "module":  "M16",
+                         "title":  "Revenue Attribution",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-156",
+                         "module":  "M16",
+                         "title":  "A/B Testing Manager",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-157",
+                         "module":  "M16",
+                         "title":  "Winner Detection",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-158",
+                         "module":  "M16",
+                         "title":  "Failure Analysis",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-159",
+                         "module":  "M16",
+                         "title":  "AI Skill Improvement",
+                         "status":  "IMPLEMENTED_DEMO"
+                     },
+                     {
+                         "id":  "FR-160",
+                         "module":  "M16",
+                         "title":  "Next Action Engine",
+                         "status":  "IMPLEMENTED_DEMO"
+                     }
+                 ]
+}
