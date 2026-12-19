@@ -59,4 +59,10 @@ tests/        vitest
 
 ## Triển khai
 
-Build tĩnh (`dist/`) – đang chạy trên Cloudflare Pages (SPA fallback mặc định).
+Build tĩnh (`dist/`) – đang chạy trên Cloudflare Pages (SPA fallback mặc định):
+**https://teenie-content-factory.pages.dev**
+
+```bash
+npm run build
+npx wrangler pages deploy dist --project-name teenie-content-factory --branch main
+```
